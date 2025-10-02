@@ -1,0 +1,2 @@
+def eh_par(numero):
+    returrn numero %2 == 0

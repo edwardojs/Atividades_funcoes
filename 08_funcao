@@ -1,0 +1,4 @@
+def analisar_lista(lista):
+soma = sum(lista)
+maoir = max (lista)
+return soma, maior
